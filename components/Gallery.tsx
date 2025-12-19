@@ -14,7 +14,7 @@ const Gallery: React.FC = () => {
         >
           <h2 className="font-serif text-4xl md:text-5xl text-rose-900 mb-4">Galeria de Memórias</h2>
           <p className="text-gray-500 font-sans max-w-lg mx-auto">
-            Pequenos registros dos nossos dias mais felizes.
+            Pequenos registros dos nossos dias juntinhos.
           </p>
         </motion.div>
 

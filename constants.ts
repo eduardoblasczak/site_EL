@@ -9,8 +9,8 @@ import { TimelineEvent, MemoryPhoto } from './types';
 export const START_DATE = new Date(2023, 12, 24);
 
 export const COUPLE_NAMES = {
-  me: "Seu Nome",
-  partner: "Nome Dela"
+  me: "Eduardo",
+  partner: "Lara"
 };
 
 export const HERO_IMAGE = "../images/hero.jpeg"; // Foto principal do casal
@@ -21,72 +21,76 @@ export const TIMELINE_DATA: TimelineEvent[] = [
     date: "24 Dez 2023",
     title: "O dia do Sim!",
     description: "O dia que marca o começo oficial da nossa história juntos. 🤩",
-    icon: 'heart'
+    image: "../images/sim.jpeg"
   },
   {
     id: 2,
     date: "1 Jan 2024",
     title: "Nossa Primeira Virada de Ano juntos",
     description: "A primeira vez que passamos o Ano Novo juntos, com muita alegria e esperança para o futuro.",
-    icon: 'map'
+    image: "../images/virada.jpeg"
   },
   {
     id: 3,
     date: "30 Set 2024",
     title: "Nossa Viagem com a Escola",
     description: "Momentos inesquecíveis que se tornaram ainda mais especiais ao seu lado.",
-    icon: 'star'
+    image: "../images/escola.jpeg"
   },
   {
     id: 4,
     date: "13 Dez 2024",
     title: "Dia da Minha Formatura",
     description: "Celebrar esse momento do seu lado foi simplesmente perfeito.",
-    icon: 'ring'
+    image: "../images/formatura.jpeg"
   },
   {
     id: 5,
     date: "23 Jan 2025",
     title: "Nossa viagem para a praia",
-    description: "Dias ensolarados e noites estreladas, criando memórias que guardarei para sempre com você!",
-    icon: 'ring'
+    description: "Dias ensolarados e muita água salgada, memórias que guardarei para sempre com você!",
+    image: "../images/praia.jpeg"
   },
   {
     id: 6,
     date: "02 Mai 2025",
     title: "Nosso passeio em Curitiba",
     description: "Um feriado que se tornou inesquecível graças à sua companhia maravilhosa.",
-    icon: 'ring'
+    image: "../images/passeio.jpeg"
   },
     {
     id: 7,
     date: "19 Jul 2025",
     title: "A formatura do Andi",
     description: "Um final de semana especial com pessoas queridas e momentos incríveis.",
-    icon: 'ring'
+    image: "../images/formaturaAndi.jpeg"
   },
 ];
 
 export const GALLERY_PHOTOS: MemoryPhoto[] = [
-  { id: 1, url: "https://picsum.photos/600/800?random=1", caption: "Sorrisos bobos", aspectRatio: "aspect-[3/4]" },
-  { id: 2, url: "https://picsum.photos/800/600?random=2", caption: "Aquele jantar", aspectRatio: "aspect-video" },
-  { id: 3, url: "https://picsum.photos/600/600?random=3", caption: "Passeio no parque", aspectRatio: "aspect-square" },
-  { id: 4, url: "https://picsum.photos/600/800?random=4", caption: "Nossa música", aspectRatio: "aspect-[3/4]" },
-  { id: 5, url: "https://picsum.photos/600/600?random=5", caption: "Café da manhã", aspectRatio: "aspect-square" },
-  { id: 6, url: "https://picsum.photos/800/600?random=6", caption: "Pôr do sol", aspectRatio: "aspect-video" },
+  { id: 1, url: "../images/1.jpeg", caption: "Primeiro peixe", aspectRatio: "aspect-[3/4]" },
+  { id: 2, url: "../images/2.jpeg", caption: "Aniver da vó", aspectRatio: "aspect-[3/4]" },
+  { id: 3, url: "../images/3.jpeg", caption: "Janta no Dewes", aspectRatio: "aspect" },
+  { id: 4, url: "../images/4.jpeg", caption: "Noite Gelada", aspectRatio: "aspect" },
+  { id: 5, url: "../images/5.jpeg", caption: "Tarde em Popi", aspectRatio: "aspect-" },
+  { id: 6, url: "../images/6.jpeg", caption: "Minha formatura", aspectRatio: "aspect-[3/4]" },
+  { id: 7, url: "../images/7.jpeg", caption: "Formatura do São Vicente", aspectRatio: "aspect-[3/4]" },
+  { id: 8, url: "../images/8.jpeg", caption: "Tarde no Sete Lagoas", aspectRatio: "aspect-[3/4]" },
 ];
 
 export const LOVE_LETTER_TEXT = `
-  Meu amor,
+  Minha princesa!
 
-  Parece que foi ontem que nossos olhares se cruzaram pela primeira vez, mas ao mesmo tempo,
-  sinto como se te conhecesse de outras vidas. Estes dois anos foram os melhores da minha jornada.
+  Você sempre quis que eu escrevesse uma carta não é mesmo? 
 
-  Você me ensinou o que é paciência, cumplicidade e, acima de tudo, o que é amar de verdade.
-  Cada sorriso seu ilumina meus dias mais cinzentos, e seu abraço é meu porto seguro.
+  Como você sabe que qa minha letra e a minha criatividade com lápis e canetas não são lá aquelas coisas, decidi fazer de uma maneira um pouquinho diferente, mas com o mesmo amor e carinho de sempre.
 
-  Obrigado por ser minha parceira, minha melhor amiga e meu grande amor.
-  Que venham muitos e muitos anos ao seu lado.
+  Nesses dois anos juntos, eu só tenho a agradecer, pois desde que você chegou na minha vida, tudo mudou, mas posso te dizer com toda certeza que foi para melhor.
 
-  Te amo infinitamente.
+  Você chegou e me fez ver de perto como a vida fica mais bonita quando temos alguém para dividi-la, ainda mais tratando-se de um serzinho tão especial e amado como você é meu amor.
+
+  Obrigado por ser a melhor namorada que Deus poderia me dar.
+  Espero poder comemorar mais muitos e muitos anos do seu lado meu bem.
+
+  Eu te amo infinitamente!
 `;

@@ -1,27 +1,25 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Heart, MapPin, Star, Calendar } from 'lucide-react';
 import { TIMELINE_DATA } from '../constants';
 import { TimelineEvent } from '../types';
 
 const Timeline: React.FC = () => {
   return (
     <section className="py-20 px-4 bg-rose-50 overflow-hidden">
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-6xl mx-auto">
+        {/* Cabeçalho da Seção */}
         <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-20"
         >
           <h2 className="font-serif text-4xl md:text-5xl text-rose-900 mb-4">Nossos Momentos</h2>
           <div className="w-24 h-1 bg-rose-300 mx-auto rounded-full"></div>
         </motion.div>
 
-        <div className="relative">
-          {/* Central Line */}
-          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-1 bg-rose-200 transform md:-translate-x-1/2"></div>
-
+        {/* Lista de Eventos */}
+        <div className="flex flex-col gap-16 md:gap-24">
           {TIMELINE_DATA.map((event, index) => (
             <TimelineItem key={event.id} event={event} index={index} />
           ))}
@@ -32,46 +30,53 @@ const Timeline: React.FC = () => {
 };
 
 const TimelineItem: React.FC<{ event: TimelineEvent; index: number }> = ({ event, index }) => {
+  // Define se é par ou ímpar para alternar os lados
   const isEven = index % 2 === 0;
-
-  const IconComponent = () => {
-    switch (event.icon) {
-      case 'map': return <MapPin className="w-6 h-6 text-white" />;
-      case 'star': return <Star className="w-6 h-6 text-white" />;
-      case 'ring': return <Heart className="w-6 h-6 text-white fill-white" />;
-      default: return <Calendar className="w-6 h-6 text-white" />;
-    }
-  };
 
   return (
     <motion.div
-      initial={{ opacity: 0, x: isEven ? -50 : 50 }}
-      whileInView={{ opacity: 1, x: 0 }}
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
-      transition={{ duration: 0.6, delay: index * 0.2 }}
-      className={`relative flex items-center justify-between md:justify-normal mb-12 ${
-        isEven ? 'md:flex-row-reverse' : 'md:flex-row'
+      transition={{ duration: 0.7 }}
+      // Flex-col no mobile (um embaixo do outro), Flex-row no desktop (lado a lado)
+      // Se for par (isEven), inverte a ordem (row-reverse)
+      className={`flex flex-col items-center md:items-center gap-8 md:gap-12 ${
+        isEven ? 'md:flex-row' : 'md:flex-row-reverse'
       }`}
     >
-      {/* Empty space for desktop layout alignment */}
-      <div className="hidden md:block w-5/12"></div>
-
-      {/* Icon Node */}
-      <div className="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-rose-400 border-4 border-rose-100 z-10 shadow-lg">
-        <IconComponent />
+      {/* Lado da Imagem (Moldura) */}
+      <div className="w-full md:w-1/2 flex justify-center">
+        <div className="relative group">
+           {/* Efeito de rotação suave na moldura */}
+          <div className={`
+            p-3 bg-white shadow-xl rounded-lg transform transition-transform duration-500 hover:scale-105 hover:rotate-0
+            ${isEven ? '-rotate-2' : 'rotate-2'}
+          `}>
+            <div className="overflow-hidden rounded h-64 md:h-80 w-full aspect-[4/3]">
+              <img 
+                src={event.image} 
+                alt={event.title}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+          {/* Pequeno detalhe decorativo atrás da foto */}
+          <div className={`absolute -z-10 top-4 bottom-4 w-full bg-rose-200 rounded-lg ${isEven ? 'left-4' : 'right-4'}`}></div>
+        </div>
       </div>
 
-      {/* Content Card */}
-      <div className={`w-full md:w-5/12 pl-12 md:pl-0 ${isEven ? 'md:pr-8 md:text-right' : 'md:pl-8 md:text-left'}`}>
-        <div className="bg-white p-6 rounded-xl shadow-md border-b-4 border-rose-200 hover:shadow-xl transition-shadow duration-300">
-          <span className="inline-block px-3 py-1 bg-rose-100 text-rose-800 text-sm font-bold rounded-full mb-2">
-            {event.date}
-          </span>
-          <h3 className="font-serif text-xl font-bold text-gray-800 mb-2">{event.title}</h3>
-          <p className="font-sans text-gray-600 leading-relaxed text-sm md:text-base">
-            {event.description}
-          </p>
-        </div>
+      {/* Lado do Texto */}
+      <div className="w-full md:w-1/2 text-center md:text-left px-4">
+        <span className="inline-block px-4 py-1 bg-rose-200 text-rose-900 text-sm font-bold rounded-full mb-4 shadow-sm">
+          {event.date}
+        </span>
+        <h3 className="font-serif text-3xl md:text-4xl text-rose-900 mb-4">
+          {event.title}
+        </h3>
+        <p className="font-sans text-gray-600 leading-relaxed text-lg">
+          {event.description}
+        </p>
       </div>
     </motion.div>
   );
