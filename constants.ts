@@ -6,44 +6,65 @@ import { TimelineEvent, MemoryPhoto } from './types';
 
 // Data de início do namoro (Ano, Mês - 1, Dia)
 // Exemplo: 2022, 0 (Janeiro), 15
-export const START_DATE = new Date(2022, 1, 14); // 14 de Fevereiro de 2022
+export const START_DATE = new Date(2023, 12, 24);
 
 export const COUPLE_NAMES = {
   me: "Seu Nome",
   partner: "Nome Dela"
 };
 
-export const HERO_IMAGE = "https://picsum.photos/1200/800?grayscale"; // Foto principal do casal
+export const HERO_IMAGE = "../images/hero.jpeg"; // Foto principal do casal
 
 export const TIMELINE_DATA: TimelineEvent[] = [
   {
     id: 1,
-    date: "14 Fev 2022",
-    title: "Onde tudo começou",
-    description: "O dia do nosso primeiro beijo sob a luz das estrelas. Eu sabia ali que minha vida mudaria para sempre.",
+    date: "24 Dez 2023",
+    title: "O dia do Sim!",
+    description: "O dia que marca o começo oficial da nossa história juntos. 🤩",
     icon: 'heart'
   },
   {
     id: 2,
-    date: "10 Ago 2022",
-    title: "Nossa Primeira Viagem",
-    description: "Aquele final de semana na praia. Rimos até a barriga doer e vimos o nascer do sol juntos.",
+    date: "1 Jan 2024",
+    title: "Nossa Primeira Virada de Ano juntos",
+    description: "A primeira vez que passamos o Ano Novo juntos, com muita alegria e esperança para o futuro.",
     icon: 'map'
   },
   {
     id: 3,
-    date: "25 Dez 2023",
-    title: "Nosso Natal Especial",
-    description: "A primeira vez que passamos o Natal com as nossas famílias reunidas. Um momento de união.",
+    date: "30 Set 2024",
+    title: "Nossa Viagem com a Escola",
+    description: "Momentos inesquecíveis que se tornaram ainda mais especiais ao seu lado.",
     icon: 'star'
   },
   {
     id: 4,
-    date: "Hoje",
-    title: "2 Anos de Nós",
-    description: "E aqui estamos, mais fortes e apaixonados do que nunca. Pronto para os próximos capítulos.",
+    date: "13 Dez 2024",
+    title: "Dia da Minha Formatura",
+    description: "Celebrar esse momento do seu lado foi simplesmente perfeito.",
     icon: 'ring'
-  }
+  },
+  {
+    id: 5,
+    date: "23 Jan 2025",
+    title: "Nossa viagem para a praia",
+    description: "Dias ensolarados e noites estreladas, criando memórias que guardarei para sempre com você!",
+    icon: 'ring'
+  },
+  {
+    id: 6,
+    date: "02 Mai 2025",
+    title: "Nosso passeio em Curitiba",
+    description: "Um feriado que se tornou inesquecível graças à sua companhia maravilhosa.",
+    icon: 'ring'
+  },
+    {
+    id: 7,
+    date: "19 Jul 2025",
+    title: "A formatura do Andi",
+    description: "Um final de semana especial com pessoas queridas e momentos incríveis.",
+    icon: 'ring'
+  },
 ];
 
 export const GALLERY_PHOTOS: MemoryPhoto[] = [
