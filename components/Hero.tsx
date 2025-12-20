@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Heart } from 'lucide-react';
-import { START_DATE, HERO_IMAGE } from '../constants';
+import { START_DATE, HERO_IMAGE } from '../src/constants';
 import { CountdownTime } from '../types';
 
 const Hero: React.FC = () => {

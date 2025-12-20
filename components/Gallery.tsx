@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GALLERY_PHOTOS } from '../constants';
+import { GALLERY_PHOTOS } from '../src/constants';
 
 const Gallery: React.FC = () => {
   return (

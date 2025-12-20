@@ -1,37 +1,37 @@
-import { TimelineEvent, MemoryPhoto } from './types';
+import { TimelineEvent, MemoryPhoto } from '../types';
 
 // ==============================================================================
 // IMPORTAÇÃO DAS IMAGENS
-// Caminho corrigido: ./src/assets/img/nome-do-arquivo.jpeg
+// Como o arquivo agora está dentro de 'src', usamos apenas './assets'
 // ==============================================================================
 
 // Hero (Capa)
-import heroImg from './src/assets/img/hero.jpeg';
+import heroImg from './assets/img/hero.jpeg';
 
 // Imagens da Timeline
-import simImg from './src/assets/img/sim.jpeg';
-import viradaImg from './src/assets/img/virada.jpeg';
-import escolaImg from './src/assets/img/escola.jpeg';
-import formaturaImg from './src/assets/img/formatura.jpeg';
-import praiaImg from './src/assets/img/praia.jpeg';
-import passeioImg from './src/assets/img/passeio.jpeg';
-import formaturaAndiImg from './src/assets/img/formaturaAndi.jpeg';
+import simImg from './assets/img/sim.jpeg';
+import viradaImg from './assets/img/virada.jpeg';
+import escolaImg from './assets/img/escola.jpeg';
+import formaturaImg from './assets/img/formatura.jpeg';
+import praiaImg from './assets/img/praia.jpeg';
+import passeioImg from './assets/img/passeio.jpeg';
+import formaturaAndiImg from './assets/img/formaturaAndi.jpeg';
 
 // Imagens da Galeria
-import img1 from './src/assets/img/1.jpeg';
-import img2 from './src/assets/img/2.jpeg';
-import img3 from './src/assets/img/3.jpeg';
-import img4 from './src/assets/img/4.jpeg';
-import img5 from './src/assets/img/5.jpeg';
-import img6 from './src/assets/img/6.jpeg';
-import img7 from './src/assets/img/7.jpeg';
-import img8 from './src/assets/img/8.jpeg';
+import img1 from './assets/img/1.jpeg';
+import img2 from './assets/img/2.jpeg';
+import img3 from './assets/img/3.jpeg';
+import img4 from './assets/img/4.jpeg';
+import img5 from './assets/img/5.jpeg';
+import img6 from './assets/img/6.jpeg';
+import img7 from './assets/img/7.jpeg';
+import img8 from './assets/img/8.jpeg';
 
 // ==========================================
 // DADOS
 // ==========================================
 
-export const START_DATE = new Date(2023, 11, 24); // 24/12/2023 (Mês 11)
+export const START_DATE = new Date(2023, 11, 24); 
 
 export const COUPLE_NAMES = {
   me: "Eduardo",

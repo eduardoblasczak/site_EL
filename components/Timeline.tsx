@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { TIMELINE_DATA } from '../constants';
+import { TIMELINE_DATA } from '../src/constants';
 import { TimelineEvent } from '../types';
 
 const Timeline: React.FC = () => {

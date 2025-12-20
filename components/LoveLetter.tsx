@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Quote } from 'lucide-react';
-import { LOVE_LETTER_TEXT, COUPLE_NAMES } from '../constants';
+import { LOVE_LETTER_TEXT, COUPLE_NAMES } from '../src/constants';
 
 const LoveLetter: React.FC = () => {
   return (

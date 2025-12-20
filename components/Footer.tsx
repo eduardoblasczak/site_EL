@@ -1,6 +1,6 @@
 import React from 'react';
 import { Heart } from 'lucide-react';
-import { COUPLE_NAMES } from '../constants';
+import { COUPLE_NAMES } from '../src/constants';
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
