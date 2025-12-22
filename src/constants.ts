@@ -1,4 +1,4 @@
-import { TimelineEvent, MemoryPhoto } from '../types';
+import { TimelineEvent, MemoryPhoto } from './types';
 
 // ==============================================================================
 // IMPORTAÇÃO DAS IMAGENS
